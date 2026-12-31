@@ -1,5 +1,11 @@
 # Guessing Game
 
-Généré le : Wed Dec 30 22:55:51 +01 2026
+## Project Information
 
-Nombre de lignes dans guessinggame.sh : 24
+Generated on: 2026-12-31 19:36:51
+
+Number of lines in guessinggame.sh: 39
+
+## Description
+
+A Bash program that asks the user to guess the number of files in the current directory.
